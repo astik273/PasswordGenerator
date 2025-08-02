@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/PasswordGenerator/static/css/main.e6c13ad2.css",
+    "main.js": "/PasswordGenerator/static/js/main.1bc24d77.js",
+    "static/js/453.96453769.chunk.js": "/PasswordGenerator/static/js/453.96453769.chunk.js",
+    "index.html": "/PasswordGenerator/index.html",
+    "main.e6c13ad2.css.map": "/PasswordGenerator/static/css/main.e6c13ad2.css.map",
+    "main.1bc24d77.js.map": "/PasswordGenerator/static/js/main.1bc24d77.js.map",
+    "453.96453769.chunk.js.map": "/PasswordGenerator/static/js/453.96453769.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.1bc24d77.js"
+  ]
+}
